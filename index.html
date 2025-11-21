@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Magical Creature </title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+</head>
+<body class="font-[poppins] bg-linear-to-tr/oklch from-pink-200 to-purple-200 bg-no-repeat min-h-[100dvh]">
+    <!-- Main Header Start -->
+    <header class="w-full flex flex-col items-center justify-center text-center py-5">
+        <h1 class="text-5xl mb-1.5 font-bold text-shadow-sm text-purple-700">✨ Magical Creature ✨</h1>
+        <p class="text-purple-700 text-lg">Generator</p>
+    </header>
+    <!-- Main Header End -->
+
+    <!-- Main Start -->
+    <main>
+        <!-- Card Section Start -->
+        <section>
+            <!-- Card Wrapper Start -->
+            <div id="cardWrapper" class="mx-auto rounded-3xl shadow-md w-[90%] max-w-md p-5 bg-slate-200 mb-5">
+                
+            </div>
+            <!-- Card Wrapper End -->             
+        </section>
+        <!-- Card Section End -->
+
+        <!-- Button Section Start -->
+        <section>
+           <!-- Button Start -->
+            <div class="grid mx-auto w-[90%] max-w-md mb-5">
+                <button type="button" id="createBtn" class="bg-linear-to-r/oklch from-pink-400 to-purple-400 flex text-center p-5 justify-center items-center rounded-full text-xl font-semibold text-slate-200 cursor-pointer shadow-md hover:scale-105 hover:shadow-lg transition-all duration-150">🌟 Generate Random Creature</button>
+            </div>
+            <div class="grid grid-cols-2 mx-auto w-[90%] max-w-md gap-5 ">
+                <button type="button" id="boostBtn" class="disabled:cursor-not-allowed bg-linear-to-r/oklch from-orange-300 to-pink-300 p-5 flex justify-center items-center text-center rounded-full font-semibold text-slate-200 shadow-sm text-xl cursor-pointer hover:scale-105 hover:shadow-md transition-all duration-150">⚡ Boost Power</button>
+                <button type="button" id="infoBtn" class="disabled:cursor-not-allowed bg-linear-to-r/oklch from-sky-300 to-purple-300 p-5 rounded-full font-semibold text-slate-200 cursor-pointer shadow-sm text-xl hover:scale-105 hover:shadow-md transition-all duration-150 ">ℹ️ Show Info</button>
+            </div>
+           <!-- Button End -->
+        </section>
+        <!-- Button Section End -->
+    </main>
+    <!-- Main End -->
+
+    <!-- Footer Start -->
+    <footer>
+        <div class="mx-auto w-[90%] max-w-md flex justify-center items-center mt-10">
+            <p class="text-purple-700 text-[1.05rem] text-center leading-relaxed">Each creature type has unique powers! 🌈</p>
+        </div>
+    </footer>
+    <!-- Footer End -->
+    <script defer src="index,.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</body>
+</html>
